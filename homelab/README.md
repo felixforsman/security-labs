@@ -35,7 +35,7 @@ Rule of thumb: a vulnerable VM gets **one** adapter, on an internal network, and
 
 ## Cisco / networking lab
 
-Separate from the VM lab: **Cisco Packet Tracer** (you already have 9.0 installed) or GNS3 for the DV1685/DV1686 switching and routing work (VLANs, DHCP snooping, DAI, OSPF).
+Separate from the VM lab: **Cisco Packet Tracer** (9.0) or GNS3 for the DV1685/DV1686 switching and routing work (VLANs, DHCP snooping, DAI, OSPF).
 
 ## Workflow per box
 
