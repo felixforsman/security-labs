@@ -30,7 +30,7 @@ Rule of thumb: a vulnerable VM gets **one** adapter, on an internal network, and
 4. **Windows AD lab** — the part that matters most for OSCP:
    - 1 Windows Server (Domain Controller)
    - 1–2 Windows 10/11 clients joined to the domain
-   - Use the free [GOAD](https://github.com/Orange-Cyberparapluie/GOAD) or a hand-built domain to practice Kerberoasting, AS-REP roasting, lateral movement.
+   - Use the free [GOAD](https://github.com/Orange-Cyberdefense/GOAD) or a hand-built domain to practice Kerberoasting, AS-REP roasting, lateral movement.
 5. **Blue-team box (optional)** — a small Linux VM running Suricata or a SIEM (matches DV1686 L06). Mirror traffic to it and write detection rules for the attacks you run. This turns every red-team exercise into a detection-engineering exercise too, which is rare and looks great to employers.
 
 ## Cisco / networking lab
