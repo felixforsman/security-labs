@@ -1,9 +1,3 @@
-<!--
-Upload checklist (delete this block before publishing):
-1. Upload this file to security-labs/homelab/.
-2. Upload img/mdrfckr-sessions-per-day.png to security-labs/homelab/img/.
-3. Set the write-up date in the table below to the day you publish.
--->
 # One SSH key, 1,008 IPs: finding the "mdrfckr" campaign in my honeynet
 
 | | |
