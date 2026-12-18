@@ -1,6 +1,8 @@
-# Home lab
+# Home lab (planned)
 
-My pentest and defence lab, built for OSCP prep and to practice what my BTH courses cover. Everything here runs isolated on my own hardware. No testing against anything I don't own.
+> **Status:** planned, not built yet. This page is the design I will follow. Build notes go here as each part is done.
+
+My planned pentest and defence lab, for OSCP prep and to practice what my BTH courses cover. It will run isolated on my own hardware. No testing against anything I don't own.
 
 ## Hardware
 
@@ -24,14 +26,14 @@ Rule of thumb: a vulnerable VM gets **one** adapter, on an internal network, and
 
 ## VMs to build (in order)
 
-1. **Kali Linux** — attacker box. 4 GB RAM, 2 cores. Snapshot after setup.
-2. **Metasploitable 2** — classic intentionally vulnerable Linux. Good for enumeration and service exploitation practice (matches DV1686 Assignment 1).
-3. **VulnHub boxes** — download OSCP-like ones from the Tj_Null list. Start with easy: Kioptrix series, FristiLeaks, Stapler.
-4. **Windows AD lab** — the part that matters most for OSCP:
+1. **Kali Linux**: attacker box. 4 GB RAM, 2 cores. Snapshot after setup.
+2. **Metasploitable 2**: classic intentionally vulnerable Linux. Good for enumeration and service exploitation practice (matches DV1686 Assignment 1).
+3. **VulnHub boxes**: download OSCP-like ones from the Tj_Null list. Start with easy: Kioptrix series, FristiLeaks, Stapler.
+4. **Windows AD lab**: the part that matters most for OSCP:
    - 1 Windows Server (Domain Controller)
-   - 1–2 Windows 10/11 clients joined to the domain
+   - 1-2 Windows 10/11 clients joined to the domain
    - Use the free [GOAD](https://github.com/Orange-Cyberdefense/GOAD) or a hand-built domain to practice Kerberoasting, AS-REP roasting, lateral movement.
-5. **Blue-team box (optional)** — a small Linux VM running Suricata or a SIEM (matches DV1686 L06). Mirror traffic to it and write detection rules for the attacks you run. This turns every red-team exercise into a detection-engineering exercise too, which is rare and looks great to employers.
+5. **Blue-team box (optional)**: a small Linux VM running Suricata or a SIEM (matches DV1686 L06). Mirror traffic to it and write detection rules for the attacks you run. This turns every red-team exercise into a detection-engineering exercise too, which is rare and looks great to employers.
 
 ## Cisco / networking lab
 
