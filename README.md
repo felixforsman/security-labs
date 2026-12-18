@@ -8,7 +8,7 @@
 ```
 
 > `root@felixforsman:~# cat /etc/motd`
-> Write-ups, homelab builds and cheat sheets from my road to **OSCP**.
+> Write-ups and my home lab plan, on my road to **OSCP**.
 
 ---
 
@@ -20,12 +20,12 @@ IT security student at Blekinge Institute of Technology (BTH), Sweden. Focus on 
 
 | Directory | What's inside |
 | --- | --- |
-| [`tryhackme/`](tryhackme/) | Write-ups for TryHackMe rooms |
-| [`hackthebox/`](hackthebox/) | Write-ups for **retired** Hack The Box machines only |
-| [`homelab/`](homelab/) | Lab builds: network segmentation, honeypots, IDS, AD lab |
-| [`cheatsheets/`](cheatsheets/) | Quick-reference notes I actually use |
-| [`tools/`](tools/) | Small scripts I've written |
-| [`templates/`](templates/) | Write-up template |
+| [`homelab/`](homelab/) | Home lab plan (not built yet) and the honeynet write-up |
+| [`tools/`](tools/) | Links to my tools ([ssh-log-analyzer](https://github.com/felixforsman/ssh-log-analyzer), [linux-hardening-audit](https://github.com/felixforsman/linux-hardening-audit)) |
+
+## `$ ls writeups`
+
+- [One SSH key, 1,008 IPs: finding the "mdrfckr" campaign in my honeynet](homelab/honeynet-mdrfckr-ssh-key-campaign.md) (threat hunting, Dec 2026)
 
 ## `$ cat roadmap.txt`
 
@@ -33,7 +33,6 @@ IT security student at Blekinge Institute of Technology (BTH), Sweden. Focus on 
 [    done     ] TryHackMe: Pre Security, Cyber Security 101
 [    done     ] Honeynet threat hunting (Suricata, Cowrie, Conpot)
 [    doing    ] TryHackMe: Jr Penetration Tester
-[    doing    ] Wazuh detection lab (homelab/)
 [    next     ] TryHackMe PT1 (spring 2027)
 [    todo     ] CompTIA Security+ (summer or autumn 2027)
 [    todo     ] HTB CPTS
