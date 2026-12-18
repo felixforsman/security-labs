@@ -33,7 +33,7 @@ Rule of thumb: a vulnerable VM gets **one** adapter, on an internal network, and
    - 1 Windows Server (Domain Controller)
    - 1-2 Windows 10/11 clients joined to the domain
    - Use the free [GOAD](https://github.com/Orange-Cyberdefense/GOAD) or a hand-built domain to practice Kerberoasting, AS-REP roasting, lateral movement.
-5. **Blue-team box (optional)**: a small Linux VM running Suricata or a SIEM (matches DV1686 L06). Mirror traffic to it and write detection rules for the attacks you run. This turns every red-team exercise into a detection-engineering exercise too, which is rare and looks great to employers.
+5. **Blue-team box (optional)**: a small Linux VM running Suricata or a SIEM (matches DV1686 L06). Mirror traffic to it and write detection rules for the attacks you run. This turns every red-team exercise into a detection-engineering exercise too.
 
 ## Cisco / networking lab
 
@@ -42,9 +42,9 @@ Separate from the VM lab: **Cisco Packet Tracer** (9.0) or GNS3 for the DV1685/D
 ## Workflow per box
 
 1. Snapshot clean.
-2. Recon → enumerate → exploit → privesc, taking notes as you go.
-3. Write it up with the template in [`../templates/writeup-template.md`](../templates/writeup-template.md).
-4. For each box, add one *defender* note: how would you detect or stop this? That's the bridge between your red and blue coursework.
+2. Recon, enumerate, exploit, privesc, taking notes as you go.
+3. Write it up as a short write-up in this repo.
+4. For each box, add one *defender* note: how would you detect or stop this? That's the bridge between red and blue coursework.
 5. Revert the snapshot.
 
 ## Safety checklist
