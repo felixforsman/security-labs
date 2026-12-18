@@ -30,10 +30,12 @@ IT security student at Blekinge Institute of Technology (BTH), Sweden. Focus on 
 ## `$ cat roadmap.txt`
 
 ```
-[    done     ] TryHackMe: Pre Security
-[    next     ] TryHackMe: Jr Penetration Tester, Security 101
-[    todo     ] PT1
-[    todo     ] CompTIA Security+
+[    done     ] TryHackMe: Pre Security, Cyber Security 101
+[    done     ] Honeynet threat hunting (Suricata, Cowrie, Conpot)
+[    doing    ] TryHackMe: Jr Penetration Tester
+[    doing    ] Wazuh detection lab (homelab/)
+[    next     ] TryHackMe PT1 (spring 2027)
+[    todo     ] CompTIA Security+ (summer or autumn 2027)
 [    todo     ] HTB CPTS
 [    todo     ] OSCP
 ```
